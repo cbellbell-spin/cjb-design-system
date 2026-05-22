@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>comp-buttons-secondary</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 4px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; line-height: 1; transition: background 150ms; background: transparent; color: #2a1215; border: 1px solid #2a1215; }
+  .btn.hover, .btn:hover { background: rgba(42,18,21,0.06); }
+  .btn.active { background: rgba(42,18,21,0.10); transform: translateY(1px) scale(0.98); }
+  .btn.disabled { opacity: 0.4; cursor: not-allowed; }
+  .focus-ring { box-shadow: 0 0 0 2px #f0eee9, 0 0 0 4px #C95B1F; }
+  .lbl { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); display: block; margin-top: 6px; text-align: center; }
+  .stack { display: flex; flex-direction: column; align-items: center; }
+</style>
+<div class="eyebrow" style="margin-bottom:14px;">Secondary button — ghost</div>
+<div class="row">
+  <div class="stack"><button class="btn">View work</button><span class="lbl">default</span></div>
+  <div class="stack"><button class="btn hover">View work</button><span class="lbl">hover</span></div>
+  <div class="stack"><button class="btn focus-ring">View work</button><span class="lbl">focus</span></div>
+  <div class="stack"><button class="btn active">View work</button><span class="lbl">active</span></div>
+  <div class="stack"><button class="btn disabled">View work</button><span class="lbl">disabled</span></div>
+</div>
+</div></body></html>

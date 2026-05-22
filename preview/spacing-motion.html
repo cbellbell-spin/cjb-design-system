@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>spacing-motion</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; }
+  .track { position: relative; height: 64px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+  .dot { position: absolute; top: 50%; left: 0; transform: translate(-50%, -50%); width: 28px; height: 28px; border-radius: 999px; background: #C95B1F; animation: slide 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) infinite alternate; }
+  @keyframes slide { from { left: 8%; } to { left: 92%; } }
+  .specs { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+  .specs strong { color: var(--dark); font-weight: 600; }
+</style>
+<div class="eyebrow" style="margin-bottom: 14px;">Motion · gentle out</div>
+<div class="grid">
+  <div class="track"><div class="dot"></div></div>
+  <div class="specs">
+    <span>ease &nbsp;<strong>cubic-bezier(0.2, 0.7, 0.2, 1)</strong></span>
+    <span>hover/focus &nbsp;<strong>150ms</strong></span>
+    <span>layout &nbsp;<strong>240ms</strong></span>
+    <span>scroll-reveal &nbsp;<strong>480ms</strong></span>
+    <span style="color:var(--subtle);">no bounce · no spring</span>
+  </div>
+</div>
+</div></body></html>

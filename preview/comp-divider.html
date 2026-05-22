@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>comp-divider</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .stack { display: flex; flex-direction: column; gap: 24px; }
+  .demo { display: flex; flex-direction: column; gap: 8px; }
+  .lbl { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); }
+  .rule { height: 1px; background: rgba(42,18,21,0.12); }
+  .rule-strong { height: 1px; background: #2a1215; }
+  .ornament { display: flex; align-items: center; gap: 12px; }
+  .ornament .line { flex: 1; height: 1px; background: rgba(42,18,21,0.12); }
+  .ornament .mark { width: 6px; height: 6px; border-radius: 999px; background: #C95B1F; }
+  .section-break { padding: 18px 0; }
+  .label-section { font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #5c2b2e; }
+</style>
+<div class="eyebrow" style="margin-bottom:14px;">Dividers · section breaks</div>
+<div class="stack">
+  <div class="demo"><div class="rule"></div><div class="lbl">1px · rgba(42,18,21,0.12) — default</div></div>
+  <div class="demo"><div class="ornament"><span class="mark"></span><span class="line"></span></div><div class="lbl">accent dot + rule — section opener</div></div>
+  <div class="demo"><div class="ornament"><span class="line"></span><span class="label-section">SECTION 02</span><span class="line"></span></div><div class="lbl">labelled break · between major sections</div></div>
+</div>
+</div></body></html>

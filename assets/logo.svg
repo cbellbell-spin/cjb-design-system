@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80" role="img" aria-label="Chris J. Bell">
+  <defs>
+    
+  </defs>
+  
+  <text x="0" y="54" font-family="Fraunces, Georgia, serif" font-weight="500" font-size="44" fill="#2a1215" letter-spacing="-0.02em" font-variation-settings="&#39;opsz&#39; 144">
+    <tspan font-style="normal">Chris </tspan><tspan font-style="italic" font-family="Fraunces, Georgia, serif">J.</tspan><tspan font-style="normal"> Bell</tspan>
+  </text>
+  
+  <line x1="124" y1="64" x2="158" y2="64" stroke="#C95B1F" stroke-width="3" stroke-linecap="round"></line>
+</svg>

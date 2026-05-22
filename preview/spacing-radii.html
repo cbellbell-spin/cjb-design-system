@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>spacing-radii</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .demo { background: var(--surface); border: 1px solid var(--border); padding: 20px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .label { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); }
+  .shape { background: #C95B1F; height: 36px; }
+  .b1 { width: 92px; border-radius: 4px; }
+  .b2 { width: 92px; border-radius: 6px; }
+  .b3 { width: 88px; border-radius: 999px; height: 22px; }
+</style>
+<div class="row">
+  <div class="demo" style="border-radius:4px;"><div class="shape b1"></div><div><div style="font-weight:600;color:var(--dark);font-size:13px;">Button</div><div class="label">4px</div></div></div>
+  <div class="demo" style="border-radius:6px;"><div class="shape b2"></div><div><div style="font-weight:600;color:var(--dark);font-size:13px;">Card · Input</div><div class="label">6px</div></div></div>
+  <div class="demo" style="border-radius:6px;"><div class="shape b3"></div><div><div style="font-weight:600;color:var(--dark);font-size:13px;">Badge · Pill</div><div class="label">999px</div></div></div>
+</div>
+</div></body></html>

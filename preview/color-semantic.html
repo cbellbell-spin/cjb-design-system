@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>color-semantic</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .sw { border-radius: 6px; overflow: hidden; border: 1px solid var(--border); }
+  .chip { height: 70px; }
+  .meta { padding: 10px 12px; background: var(--surface); font-size: 12px; }
+  .name { font-weight: 600; }
+  .hex { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .use { font-size: 10px; color: var(--subtle); margin-top: 6px; letter-spacing: 0.04em; text-transform: uppercase; }
+</style>
+<div class="row">
+  <div class="sw"><div class="chip" style="background:#ff8a80"></div><div class="meta"><div class="name">Coral</div><div class="hex">#ff8a80</div><div class="use">Badges only</div></div></div>
+  <div class="sw"><div class="chip" style="background:#2E8757"></div><div class="meta"><div class="name">Success</div><div class="hex">#2E8757</div><div class="use">Confirmations</div></div></div>
+  <div class="sw"><div class="chip" style="background:#666666"></div><div class="meta"><div class="name">Muted text</div><div class="hex">#666666</div><div class="use">Secondary copy</div></div></div>
+  <div class="sw"><div class="chip" style="background:#999999"></div><div class="meta"><div class="name">Subtle text</div><div class="hex">#999999</div><div class="use">Captions / meta</div></div></div>
+</div>
+</div></body></html>

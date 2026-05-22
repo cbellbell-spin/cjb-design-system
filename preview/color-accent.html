@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>color-accent</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; align-items: stretch; }
+  .sw { border-radius: 6px; overflow: hidden; border: 1px solid var(--border); }
+  .chip { height: 110px; display:flex; align-items:flex-end; padding: 12px; color: #fff; }
+  .meta { padding: 10px 12px; background: var(--surface); font-size: 12px; }
+  .name { font-weight: 600; }
+  .hex { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); margin-top:2px; }
+  .role { font-size: 11px; color: rgba(255,255,255,0.85); font-weight: 500; }
+  .swatch-big { grid-column: span 2; }
+  .swatch-big .chip { height: 110px; }
+</style>
+<div class="row">
+  <div class="sw swatch-big"><div class="chip" style="background:#C95B1F"><div><div class="role">PRIMARY ACCENT</div></div></div><div class="meta"><div class="name">Accent · burnt copper</div><div class="hex">#C95B1F</div></div></div>
+  <div class="sw"><div class="chip" style="background:#a94c1a"><div><div class="role">HOVER</div></div></div><div class="meta"><div class="name">Accent hover</div><div class="hex">#a94c1a</div></div></div>
+</div>
+<div style="margin-top:14px; font-size:12px; color:var(--muted); line-height:1.5;">
+  One accent. Used surgically — primary CTAs, links, single highlight per view.
+</div>
+</div></body></html>

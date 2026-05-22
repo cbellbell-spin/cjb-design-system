@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>comp-badges</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.02em; padding: 4px 10px; border-radius: 999px; }
+  .b-coral { background: #ff8a80; color: #2a1215; }
+  .b-muted { background: rgba(42,18,21,0.08); color: #5c2b2e; }
+  .b-success { background: rgba(46,135,87,0.14); color: #2E8757; }
+  .b-dark { background: #2a1215; color: #f0eee9; }
+  .b-outline { background: transparent; color: #2a1215; border: 1px solid rgba(42,18,21,0.2); }
+  .dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+</style>
+<div class="eyebrow" style="margin-bottom:14px;">Badges · pills</div>
+<div class="row">
+  <span class="badge b-coral">New</span>
+  <span class="badge b-coral"><span class="dot"></span>Beta</span>
+  <span class="badge b-muted">Draft</span>
+  <span class="badge b-success">Shipped</span>
+  <span class="badge b-dark">Archive</span>
+  <span class="badge b-outline">Reading</span>
+</div>
+</div></body></html>

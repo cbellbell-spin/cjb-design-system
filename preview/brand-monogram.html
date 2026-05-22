@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>brand-monogram</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; align-items: center; }
+  .stage { background: #f0eee9; padding: 16px; border-radius: 6px; display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 110px; }
+  .stage.dark { background: #2a1215; }
+  .stage.cream { background: #fff; border: 1px solid rgba(42,18,21,0.08); }
+  .mark-lg { width: 88px; height: 88px; border-radius: 12px; background: #2a1215; color: #f0eee9; display: flex; align-items: center; justify-content: center; font-family: 'Fraunces', serif; font-weight: 600; font-size: 32px; letter-spacing: -0.02em; position: relative; }
+  .mark-lg .u { position: absolute; bottom: 14px; left: 28%; width: 44%; height: 2px; background: #C95B1F; border-radius: 2px; }
+  .lbl { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); margin-top: 6px; text-align: center; }
+  .stack { display: flex; flex-direction: column; align-items: center; }
+</style>
+<div class="row">
+  <div class="stack"><div class="stage"><div class="mark-lg">CJB<div class="u"></div></div></div><div class="lbl">on cream</div></div>
+  <div class="stack"><div class="stage cream"><div class="mark-lg">CJB<div class="u"></div></div></div><div class="lbl">on surface</div></div>
+  <div class="stack"><div class="stage dark"><div class="mark-lg" style="background:#f0eee9;color:#2a1215;">CJB<div class="u"></div></div></div><div class="lbl">on dark · inverted</div></div>
+</div>
+</div></body></html>

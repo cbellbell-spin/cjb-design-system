@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>color-surfaces</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .sw { border-radius: 6px; overflow: hidden; border: 1px solid var(--border); }
+  .chip { height: 88px; }
+  .meta { padding: 10px 12px; background: var(--surface); font-size: 12px; }
+  .name { font-weight: 600; color: var(--dark); }
+  .hex { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 2px; }
+</style>
+<div class="row">
+  <div class="sw"><div class="chip" style="background:#f0eee9; border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">Background</div><div class="hex">#f0eee9</div></div></div>
+  <div class="sw"><div class="chip" style="background:#ffffff; border-bottom:1px solid var(--border)"></div><div class="meta"><div class="name">Surface</div><div class="hex">#ffffff</div></div></div>
+  <div class="sw"><div class="chip" style="background:#2a1215"></div><div class="meta"><div class="name">Dark</div><div class="hex">#2a1215</div></div></div>
+  <div class="sw"><div class="chip" style="background:#5c2b2e"></div><div class="meta"><div class="name">Muted dark</div><div class="hex">#5c2b2e</div></div></div>
+</div>
+</div></body></html>

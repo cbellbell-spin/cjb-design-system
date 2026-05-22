@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>comp-nav</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .nav { background: #f0eee9; border: 1px solid rgba(42,18,21,0.08); border-radius: 6px; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
+  .wm { font-family: 'Fraunces', Georgia, serif; font-size: 18px; font-weight: 500; color: #2a1215; letter-spacing: -0.02em; }
+  .wm .j {
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: #C95B1F;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+  .links { display: flex; gap: 24px; align-items: center; }
+  .links a { font-family: 'DM Sans', sans-serif; font-size: 14px; color: #2a1215; text-decoration: none; }
+  .links a.active { color: #C95B1F; }
+  .links a:hover { color: #C95B1F; }
+  .cta { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 4px; background: #C95B1F; color: #fff; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500; text-decoration: none; }
+</style>
+<div class="eyebrow" style="margin-bottom:12px;">Navigation bar</div>
+<div class="nav">
+  <div class="wm">Chris <span class="j">J.</span> Bell</div>
+  <div class="links">
+    <a class="active" href="#">Work</a>
+    <a href="#">Writing</a>
+    <a href="#">About</a>
+    <a class="cta" href="#">Get in touch</a>
+  </div>
+</div>
+</div></body></html>

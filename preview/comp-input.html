@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>comp-input</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 500; color: #5c2b2e; }
+  .input { font-family: 'DM Sans', sans-serif; font-size: 14px; padding: 10px 12px; background: #fff; border: 1px solid rgba(42,18,21,0.12); border-radius: 6px; color: #2a1215; }
+  .input::placeholder { color: #999; }
+  .input.focus { border-color: #C95B1F; box-shadow: 0 0 0 3px rgba(201,91,31,0.18); outline: none; }
+  .input.error { border-color: #C95B1F; }
+  .help { font-size: 11px; color: #666; }
+  .err { font-size: 11px; color: #C95B1F; }
+</style>
+<div class="eyebrow" style="margin-bottom:14px;">Form input · field + label</div>
+<div class="grid">
+  <div class="field"><label>Email</label><input class="input" placeholder="you@example.com" /><span class="help">Default — rest state</span></div>
+  <div class="field"><label>Name</label><input class="input focus" value="Chris" /><span class="help">Focus — 3px copper ring</span></div>
+  <div class="field"><label>Workout type</label><input class="input" value="Tempo run · 6 mi" /><span class="help">Filled</span></div>
+  <div class="field"><label>Email</label><input class="input error" value="not-an-email" /><span class="err">Doesn't look like an email.</span></div>
+</div>
+</div></body></html>

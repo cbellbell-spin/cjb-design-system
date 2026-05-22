@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>spacing-shadows</title>
+<link rel="stylesheet" href="_card.css">
+</head>
+<body>
+<div class="card-wrap">
+<style>
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 12px 0 28px; }
+  .demo { background: var(--surface); border-radius: 6px; padding: 24px 16px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); border: 1px solid rgba(42,18,21,0.04); }
+  .sm { box-shadow: 0 1px 2px rgba(42,18,21,0.06); }
+  .md { box-shadow: 0 4px 12px rgba(42,18,21,0.08); }
+  .lg { box-shadow: 0 12px 32px rgba(42,18,21,0.10); }
+  .name { color: var(--dark); font-weight: 600; font-family: 'DM Sans', sans-serif; font-size: 13px; margin-bottom: 6px; }
+</style>
+<div class="eyebrow" style="margin-bottom: 6px;">Warm-tinted shadows · rgba(42,18,21,…)</div>
+<div class="row">
+  <div class="demo sm"><div class="name">shadow-sm</div>0 1px 2px / 0.06</div>
+  <div class="demo md"><div class="name">shadow-md</div>0 4px 12px / 0.08</div>
+  <div class="demo lg"><div class="name">shadow-lg</div>0 12px 32px / 0.10</div>
+</div>
+</div></body></html>

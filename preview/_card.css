@@ -1,0 +1,50 @@
+/* Shared styles for design-system preview cards.
+   Each card is a single self-contained HTML file rendered at 700px wide. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #f0eee9;
+  --surface: #ffffff;
+  --dark: #2a1215;
+  --muted-dark: #5c2b2e;
+  --accent: #C95B1F;
+  --accent-hover: #a94c1a;
+  --coral: #ff8a80;
+  --success: #2E8757;
+  --muted: #666666;
+  --subtle: #999999;
+  --border: rgba(42, 18, 21, 0.12);
+  --shadow-sm: 0 1px 2px rgba(42, 18, 21, 0.06);
+  --shadow-md: 0 4px 12px rgba(42, 18, 21, 0.08);
+  --shadow-lg: 0 12px 32px rgba(42, 18, 21, 0.10);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: var(--dark);
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card-wrap {
+  padding: 24px;
+  width: 700px;
+  min-height: 100px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-dark);
+}
+
+.mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.serif { font-family: 'Fraunces', Georgia, serif; }
+.muted { color: var(--muted); }
+.subtle { color: var(--subtle); }

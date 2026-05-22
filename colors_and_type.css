@@ -1,0 +1,358 @@
+/* ============================================================
+   CJB Design System — colors_and_type.css
+   Drop this file at the root of any Astro/Tailwind/React app.
+   Pairs with tailwind.config.js (extend block) for utility classes.
+   ============================================================ */
+
+/* ---------- Fonts (Google) ----------
+   If self-hosting later, drop .woff2 files into /fonts and replace
+   the @import below with local @font-face declarations.
+------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ============================================================
+   1. TOKENS — CSS Custom Properties
+   ============================================================ */
+:root {
+  /* ---- Color ---- */
+  --color-bg:            #f0eee9;  /* warm cream / parchment */
+  --color-surface:       #ffffff;  /* cards, elevated panels */
+  --color-dark:          #2a1215;  /* primary text, dark sections */
+  --color-muted-dark:    #5c2b2e;  /* secondary text on dark, borders */
+  --color-accent:        #C95B1F;  /* burnt copper — CTAs, links */
+  --color-accent-hover:  #a94c1a;  /* accent darkened ~15% */
+  --color-coral:         #ff8a80;  /* badges / alerts only */
+  --color-success:       #2E8757;
+  --color-muted:         #666666;
+  --color-subtle:        #999999;
+
+  /* Semantic surfaces */
+  --fg-1: var(--color-dark);
+  --fg-2: var(--color-muted-dark);
+  --fg-3: var(--color-muted);
+  --fg-4: var(--color-subtle);
+  --link: var(--color-accent);
+  --border: rgba(42, 18, 21, 0.12);
+  --border-strong: var(--color-muted-dark);
+
+  /* ---- Type ---- */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+
+  --text-xs:   0.64rem;
+  --text-sm:   0.8rem;
+  --text-base: 1rem;
+  --text-lg:   1.25rem;
+  --text-xl:   1.563rem;
+  --text-2xl:  1.953rem;
+  --text-3xl:  2.441rem;
+  --text-4xl:  3.052rem;
+
+  --leading-tight:  1.15;
+  --leading-snug:   1.3;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-eyebrow: 0.08em;
+
+  /* ---- Spacing (8pt grid) ---- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---- Radii ---- */
+  --radius-button: 4px;
+  --radius-card:   6px;
+  --radius-pill:   999px;
+
+  /* ---- Shadows (warm-tinted) ---- */
+  --shadow-sm: 0 1px 2px rgba(42, 18, 21, 0.06);
+  --shadow-md: 0 4px 12px rgba(42, 18, 21, 0.08);
+  --shadow-lg: 0 12px 32px rgba(42, 18, 21, 0.10);
+  --shadow-xl: 0 20px 60px rgba(42, 18, 21, 0.14); /* modals, drawers */
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 480ms;
+}
+
+/* ============================================================
+   2. BASE — element-level semantics
+   ============================================================ */
+html { font-size: 16px; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--fg-1);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Headings — Fraunces */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--fg-1);
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--leading-tight);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-4xl);
+  font-weight: 500;
+  font-variation-settings: 'opsz' 144;
+}
+h2 {
+  font-size: var(--text-3xl);
+  font-weight: 500;
+  font-variation-settings: 'opsz' 96;
+}
+h3 {
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  font-variation-settings: 'opsz' 48;
+}
+h4 {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  font-variation-settings: 'opsz' 24;
+}
+h5 { font-size: var(--text-lg); font-weight: 600; }
+h6 { font-size: var(--text-base); font-weight: 600; }
+
+p {
+  margin: 0 0 var(--space-4);
+  line-height: var(--leading-normal);
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-thickness var(--dur-fast) var(--ease-out);
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+code, kbd, samp, pre {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+small { font-size: var(--text-sm); color: var(--fg-3); }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: var(--space-12) 0;
+}
+
+::selection { background: var(--color-accent); color: #fff; }
+
+/* ============================================================
+   3. UTILITY classes (lightweight; Tailwind handles the rest)
+   ============================================================ */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--fg-2);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 144;
+  font-weight: 500;
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+.metric {
+  font-family: var(--font-display);
+  font-feature-settings: 'tnum' 1;
+  font-variation-settings: 'opsz' 96;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.metric-mono {
+  font-family: var(--font-mono);
+  font-feature-settings: 'tnum' 1;
+  font-weight: 500;
+}
+
+.muted { color: var(--fg-3); }
+.subtle { color: var(--fg-4); }
+
+/* Dark section helper */
+.dark-section {
+  background: var(--color-dark);
+  color: var(--color-bg);
+}
+.dark-section h1,
+.dark-section h2,
+.dark-section h3,
+.dark-section h4 { color: var(--color-bg); }
+.dark-section .muted { color: #b9a8aa; }
+
+/* ============================================================
+   4. COMPONENTS — primitive recipes
+   ============================================================ */
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--text-base);
+  line-height: 1;
+  padding: 12px 20px;
+  border-radius: var(--radius-button);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-fast) var(--ease-out);
+}
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.btn:active { transform: translateY(1px) scale(0.98); }
+.btn[disabled] { opacity: 0.4; cursor: not-allowed; }
+
+.btn-primary {
+  background: var(--color-accent);
+  color: #fff;
+}
+.btn-primary:hover { background: var(--color-accent-hover); }
+
+.btn-secondary,
+.btn-ghost {
+  background: transparent;
+  color: var(--fg-1);
+  border-color: var(--fg-1);
+}
+.btn-secondary:hover,
+.btn-ghost:hover {
+  background: rgba(42, 18, 21, 0.06);
+}
+
+.dark-section .btn-secondary,
+.dark-section .btn-ghost {
+  color: var(--color-bg);
+  border-color: var(--color-bg);
+}
+.dark-section .btn-secondary:hover,
+.dark-section .btn-ghost:hover {
+  background: rgba(240, 238, 233, 0.08);
+}
+
+/* Soft button — lower-contrast variant for secondary actions inside panels.
+   Cream background, dark text, no visible border. */
+.btn-soft {
+  background: var(--color-bg);
+  color: var(--fg-1);
+  border-color: transparent;
+}
+.btn-soft:hover {
+  background: rgba(42, 18, 21, 0.10);
+}
+.dark-section .btn-soft {
+  background: rgba(240, 238, 233, 0.10);
+  color: var(--color-bg);
+}
+.dark-section .btn-soft:hover {
+  background: rgba(240, 238, 233, 0.18);
+}
+
+/* ---- Badge ---- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-coral);
+  color: var(--color-dark);
+}
+.badge-muted {
+  background: rgba(42, 18, 21, 0.08);
+  color: var(--fg-2);
+}
+.badge-success {
+  background: rgba(46, 135, 87, 0.14);
+  color: var(--color-success);
+}
+
+/* ---- Card ---- */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--dur-base) var(--ease-out),
+              transform var(--dur-base) var(--ease-out);
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+/* ---- Form input ---- */
+.field { display: flex; flex-direction: column; gap: var(--space-2); }
+.field label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--fg-2);
+}
+.input {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  padding: 10px 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  color: var(--fg-1);
+  transition: border-color var(--dur-fast) var(--ease-out),
+              box-shadow var(--dur-fast) var(--ease-out);
+}
+.input::placeholder { color: var(--fg-4); }
+.input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(201, 91, 31, 0.18);
+}
